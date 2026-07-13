@@ -2,3 +2,4 @@
 "-learn Git branches" 
 "-Practice Pull Requests" 
 "-Master conflict resolution" 
+"- Review code daily" 
